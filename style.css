@@ -329,7 +329,6 @@ code {
     word-break: break-word;
     margin: 0;
 
-    /* Добавляем эти две строчки, чтобы сбросить автоматические отступы табов */
     tab-size: 0;
     text-align: left;
 }
@@ -378,6 +377,12 @@ code {
     font-size: 0.9rem;
     color: var(--color-on-surface-variant);
     margin-bottom: 0;
+}
+
+/* ===== Conclusion =====*/
+
+#conclusion {
+    margin-top: 20px;
 }
 
 /* ===== Footer ===== */
